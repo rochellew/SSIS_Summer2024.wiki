@@ -43,8 +43,7 @@ CREATE TABLE Customers (
     CustomerID INT PRIMARY KEY,
     FirstName NVARCHAR(50),
     LastName NVARCHAR(50),
-    Email NVARCHAR(100),
-    FullName NVARCHAR(101)
+    Email NVARCHAR(100)
 );
 
 CREATE TABLE Orders (
