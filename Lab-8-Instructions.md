@@ -1,10 +1,10 @@
 # CSCI 3020 - Working with ETL 
 
 ## Checklist
-- [ ] Create CSV data files
-- [ ] Create database / required tables
-- [ ] Create SSIS package
-- [ ] Obtain screenshots of successful processes 
+* [ ] Create CSV data files
+* [ ] Create database / required tables
+* [ ] Create SSIS package
+* [ ] Obtain screenshots of successful processes 
 
 ### Creating CSVs
 
